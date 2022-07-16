@@ -6,3 +6,5 @@
 Gen LaneNet在虚拟顶视图中提出一种几何引导的新车道线锚点。通过图像分割学习与3D车道线预测的解耦，该算法实现了更高性能，并且更适用于未观察到场景。3D LaneNet+提出了一种无锚点半局部表征方法来表示车道线，而不是将每条车道线与预定义的锚点关联起来。虽然检测更多车道线拓扑结构的能力显示了无锚点（anchor- free）方法的威力，然而这些方法都需要以有监督方式学习投影矩阵，以便将图像视图特征与俯视特征对齐，这可能会导致高度信息丢失。
 
 https://once-3dlanes.github.io/
+
+https://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&mid=2247609309&idx=2&sn=a63b4ed0aac231c2b0858f6b6457f20a&chksm=fbfd00e9cc8a89ffce7a9ccc3ff71014ad34c07604bbed520a7a9908814f73a070abd4bbe579&mpshare=1&scene=1&srcid=0529qAQXkcsy4RnbpOQ7z0mM&sharer_sharetime=1653793065265&sharer_shareid=27659cfc69b2d1e23cce8713b78021ba&version=4.0.8.6027&platform=win#rd
